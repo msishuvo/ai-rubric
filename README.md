@@ -9,9 +9,9 @@ knowing who wrote it, and gives a verdict.
 
 | Host you are in | Judges |
 |---|---|
-| Claude Code | Codex `gpt-6.2-astra` (high) and Antigravity `gemini-4-carbon-high` |
+| Claude Code | Codex `gpt-6.3-astra` (high) and Antigravity `gemini-4-carbon-high` |
 | Codex | Claude `claude-opus-5-5` (high) and Antigravity `gemini-4-carbon-high` |
-| Antigravity | Claude `claude-opus-5-5` (high) and Codex `gpt-6.2-astra` (high) |
+| Antigravity | Claude `claude-opus-5-5` (high) and Codex `gpt-6.3-astra` (high) |
 
 The models are fixed in code (`ai_rubric/judges.py`). If Codex or Claude
 fails because it hit its usage limit, a Gemini model runs in its place, so

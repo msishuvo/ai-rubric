@@ -17,7 +17,7 @@ class BuildCommandTest(unittest.TestCase):
     def test_codex_command(self):
         self.assertEqual(
             build_command(JUDGES["codex"], "/bin/codex", "P", "/w", DIRS, "/o.md"),
-            ["/bin/codex", "exec", "-m", "gpt-6.2-astra", "-c", 'model_reasoning_effort="high"',
+            ["/bin/codex", "exec", "-m", "gpt-6.3-astra", "-c", 'model_reasoning_effort="high"',
              "-s", "read-only", "-C", "/w", "--skip-git-repo-check", "--ephemeral",
              "-o", "/o.md", "P"])
 

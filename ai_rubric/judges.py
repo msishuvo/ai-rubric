@@ -13,7 +13,7 @@ class Judge:
 
 JUDGES: dict[str, Judge] = {
     "claude": Judge("claude", "claude-opus-5-5", "high"),
-    "codex": Judge("codex", "gpt-6.2-astra", "high"),
+    "codex": Judge("codex", "gpt-6.3-astra", "high"),
     "agy": Judge("agy", "gemini-4-carbon-high", None),  # effort is part of the model id
 }
 

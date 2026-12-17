@@ -149,7 +149,7 @@ class MainTest(unittest.TestCase):
         run_dir.mkdir()
         (run_dir / "run.json").write_text('{"host": "agy"}')
         verdicts = [Verdict("neon", "gemini-4-neon-high", True, "keep", None, 1.0),
-                    Verdict("codex", "gpt-6.2-astra", True, "keep", None, 1.0)]
+                    Verdict("codex", "gpt-6.3-astra", True, "keep", None, 1.0)]
         with mock.patch.object(cli, "resume_consult", return_value=(run_dir, verdicts)):
             _, out, _ = self.call("--resume", str(run_dir))
         self.assertIn("gemini-4-neon-high was called in its place", out)

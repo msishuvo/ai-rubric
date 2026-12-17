@@ -296,7 +296,7 @@ class RunConsultTest(unittest.TestCase):
         cfg = self.config(cli_paths={"claude": self.fake("claude"), "codex": self.fake("codex")})
         _, verdicts = run_consult("agy", "Q", str(self.ws), [], cfg)
         self.assertEqual([(v.judge, v.model, v.ok) for v in verdicts],
-                         [("claude", "claude-opus-5-5", True), ("codex", "gpt-6.2-astra", True)])
+                         [("claude", "claude-opus-5-5", True), ("codex", "gpt-6.3-astra", True)])
 
     def test_agy_host_usage_limit_brings_in_carbon(self):
         cfg = self.config(cli_paths={"claude": self.fake("claude"),

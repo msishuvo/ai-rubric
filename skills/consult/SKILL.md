@@ -1,6 +1,6 @@
 ---
 name: consult
-description: Get independent, blind, two-sided verdicts from two other AI models (pinned Claude Opus 5.5, GPT-6.2 Astra, Gemini 4 Carbon; Gemini stands in on a usage limit) on a proposal. Use when a second opinion could change the outcome - design or UI choices, architecture, product or pricing scope, choosing between options, reviewing a plan or proposal from anyone (yourself, the user, another tool), or the user asks "is this good enough?". Also when the user says "consult", "council this" or /consult. Do NOT use for factual lookups, explaining code, small edits, bugs with a clear cause, running commands, or when the user says "no council".
+description: Get independent, blind, two-sided verdicts from two other AI models (pinned Claude Opus 5.5, GPT-6.3 Astra, Gemini 4 Carbon; Gemini stands in on a usage limit) on a proposal. Use when a second opinion could change the outcome - design or UI choices, architecture, product or pricing scope, choosing between options, reviewing a plan or proposal from anyone (yourself, the user, another tool), or the user asks "is this good enough?". Also when the user says "consult", "council this" or /consult. Do NOT use for factual lookups, explaining code, small edits, bugs with a clear cause, running commands, or when the user says "no council".
 ---
 
 # consult
