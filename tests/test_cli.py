@@ -119,7 +119,7 @@ class MainTest(unittest.TestCase):
         self.assertIn("--from", err)
 
     def test_partial_auth_failure_prints_quoted_recovery_commands(self):
-        verdicts = [Verdict("claude", "claude-opus-5-5", False, "", "Login expired", 1.0,
+        verdicts = [Verdict("claude", "claude-opus-5-6", False, "", "Login expired", 1.0,
                             "authentication_required"),
                     Verdict("agy", "gemini-4-neon-high", True, "keep", None, 1.0)]
         with mock.patch.object(cli, "run_consult", return_value=(Path("/saved/run with spaces"), verdicts)):
@@ -131,7 +131,7 @@ class MainTest(unittest.TestCase):
         self.assertIn("--login", out)
 
     def test_agy_host_runs_and_names_carbon_stand_in(self):
-        verdicts = [Verdict("claude", "claude-opus-5-5", True, "keep", None, 1.0),
+        verdicts = [Verdict("claude", "claude-opus-5-6", True, "keep", None, 1.0),
                     Verdict("agy", "gemini-4-carbon-high", True, "keep", None, 1.0)]
         with mock.patch.object(cli, "run_consult", return_value=(Path("/saved/run"), verdicts)) as run:
             code, out, _ = self.call("--from", "agy", "--brief", str(self.brief))

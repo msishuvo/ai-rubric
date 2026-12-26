@@ -10,7 +10,7 @@ class BuildCommandTest(unittest.TestCase):
     def test_claude_command(self):
         self.assertEqual(
             build_command(JUDGES["claude"], "/bin/claude", "P", "/w", DIRS, "/o.md"),
-            ["/bin/claude", "-p", "P", "--model", "claude-opus-5-5", "--effort", "high",
+            ["/bin/claude", "-p", "P", "--model", "claude-opus-5-6", "--effort", "high",
              "--permission-mode", "plan", "--output-format", "text",
              "--add-dir", "/x y", "--add-dir", "/z"])
 

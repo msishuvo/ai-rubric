@@ -9,6 +9,10 @@ entry from this file as its notes:
 `gh release create v<version> --verify-tag --title "v<version>" --notes-file <entry.md>`.
 Each saved run records the version that made it (`tool_version` in `run.json`).
 
+## 1.1.3 - 2026-12-26
+
+- The Claude judge is `claude-opus-5-6` (was `claude-opus-5-5`).
+
 ## 1.1.2 - 2026-12-17
 
 - The Codex judge is `gpt-6.3-astra` (was `gpt-6.2-astra`).
